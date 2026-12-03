@@ -178,7 +178,11 @@ struct MultiMonthWidgetView: View {
     }
 
     private var navigationSize: CGFloat {
-        family == .systemExtraLarge ? 14 : 10
+        switch family {
+        case .systemExtraLarge: return 14
+        case .systemLarge: return 11
+        default: return 10
+        }
     }
 
     @ViewBuilder

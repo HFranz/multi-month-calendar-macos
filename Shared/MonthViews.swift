@@ -32,13 +32,15 @@ struct CalendarStyle {
     var showWeekNumbers: Bool
     var rowSpacing: CGFloat
     var columnSpacing: CGFloat
+    /// Horizontal gap between months placed side by side
+    var monthSpacing: CGFloat
 
     /// Medium widget: three months side by side
-    static let compact = CalendarStyle(dayFontSize: 10, titleFontSize: 11, showWeekNumbers: false, rowSpacing: 1, columnSpacing: 0)
+    static let compact = CalendarStyle(dayFontSize: 9, titleFontSize: 11, showWeekNumbers: false, rowSpacing: 1, columnSpacing: 1.5, monthSpacing: 8)
     /// Large widget: three months stacked, height is the constraint
-    static let stacked = CalendarStyle(dayFontSize: 11, titleFontSize: 11, showWeekNumbers: true, rowSpacing: 1, columnSpacing: 4)
+    static let stacked = CalendarStyle(dayFontSize: 12, titleFontSize: 12, showWeekNumbers: true, rowSpacing: 1, columnSpacing: 4, monthSpacing: 0)
     /// Extra large widget and app window
-    static let large = CalendarStyle(dayFontSize: 15, titleFontSize: 16, showWeekNumbers: true, rowSpacing: 5, columnSpacing: 4)
+    static let large = CalendarStyle(dayFontSize: 15, titleFontSize: 16, showWeekNumbers: true, rowSpacing: 5, columnSpacing: 4, monthSpacing: 20)
 
     /// Fixed widths so the columns of stacked months line up exactly
     var weekNumberWidth: CGFloat { dayFontSize * 1.6 }
@@ -81,7 +83,7 @@ struct MultiMonthView<Accessory: View>: View {
     var body: some View {
         switch layout {
         case .row:
-            HStack(alignment: .top, spacing: style.dayFontSize * 1.3) {
+            HStack(alignment: .top, spacing: style.monthSpacing) {
                 ForEach(months) { month in
                     if month.id == months.last?.id {
                         MonthGridView(month: month, style: style, accessory: accessory)
@@ -93,7 +95,7 @@ struct MultiMonthView<Accessory: View>: View {
         case .grid(let columns):
             VStack(alignment: .leading, spacing: style.dayFontSize * 1.5) {
                 ForEach(Array(rows(columns: columns).enumerated()), id: \.offset) { _, row in
-                    HStack(alignment: .top, spacing: style.dayFontSize * 1.3) {
+                    HStack(alignment: .top, spacing: style.monthSpacing) {
                         ForEach(row) { month in
                             MonthGridView(month: month, style: style)
                         }
@@ -277,7 +279,7 @@ private struct DayCell: View {
             .frame(maxWidth: .infinity)
             .background {
                 if day.isToday {
-                    let size = style.dayFontSize * 1.6
+                    let size = style.dayFontSize * (style.showWeekNumbers ? 1.6 : 1.45)
                     if isFullColor {
                         Circle().fill(Color.red).frame(width: size, height: size)
                     } else {

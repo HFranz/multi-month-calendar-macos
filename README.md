@@ -7,6 +7,18 @@ A desktop and Notification Center widget for macOS that shows the **previous, cu
 
 Requires macOS 14 or later. The layout was designed for macOS 27.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/widget-large.png" alt="Large widget with three stacked months and week numbers" width="340">
+  &nbsp;
+  <img src="docs/screenshots/widget-medium.png" alt="Medium widget with three months side by side" width="340">
+</p>
+
+<p>
+  <img src="docs/screenshots/app.png" alt="Companion app showing six months" width="700">
+</p>
+
 ## Contents
 
 ```
