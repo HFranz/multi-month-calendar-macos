@@ -1,60 +1,60 @@
 {
-  "sourceLanguage": "en",
-  "strings": {
-    "CFBundleDisplayName": {
-      "comment": "Bundle display name",
-      "extractionState": "extracted_with_value",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "new",
-            "value": "Multi-Month Calendar"
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrmonatskalender"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mehrmonatskalender"
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Multi-Month Calendar"
           }
         }
       }
     },
-    "CFBundleName": {
-      "comment": "Bundle name",
-      "extractionState": "extracted_with_value",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "new",
-            "value": "Multi-Month Calendar"
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mehrmonatskalender"
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mehrmonatskalender"
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Multi-Month Calendar"
           }
         }
       }
     },
-    "NSHumanReadableCopyright": {
-      "comment": "Copyright (human-readable)",
-      "extractionState": "extracted_with_value",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "new",
-            "value": "Copyright © 2026 Heinrich Franz. Free software under the GNU GPL v3 or later. No warranty."
+    "NSHumanReadableCopyright" : {
+      "comment" : "Copyright (human-readable)",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copyright © 2026 Heinrich Franz. Freie Software unter der GNU GPL v3 oder neuer. Ohne Gewährleistung."
           }
         },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Copyright © 2026 Heinrich Franz. Freie Software unter der GNU GPL v3 oder neuer. Ohne Gewährleistung."
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Copyright © 2026 Heinrich Franz. Free software under the GNU GPL v3 or later. No warranty."
           }
         }
       }
     }
   },
-  "version": "1.0"
+  "version" : "1.0"
 }
