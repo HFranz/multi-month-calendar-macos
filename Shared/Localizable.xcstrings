@@ -1,0 +1,127 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Wk": {
+      "comment": "Column header: calendar week number",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "KW"
+          }
+        }
+      }
+    },
+    "Three Months": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drei Monate"
+          }
+        }
+      }
+    },
+    "Previous, current and next month at a glance, with month navigation.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vormonat, aktueller und nächster Monat auf einen Blick, mit Blätterfunktion."
+          }
+        }
+      }
+    },
+    "Change Month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monat wechseln"
+          }
+        }
+      }
+    },
+    "Months": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monate"
+          }
+        }
+      }
+    },
+    "Previous month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorheriger Monat"
+          }
+        }
+      }
+    },
+    "Next month": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nächster Monat"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute"
+          }
+        }
+      }
+    },
+    "Multi-Month Calendar": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehrmonatskalender"
+          }
+        }
+      }
+    },
+    "To add the widget: right-click the desktop → “Edit Widgets…” → search for “Multi-Month Calendar” and choose Medium, Large or Extra Large.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widget hinzufügen: Rechtsklick auf den Schreibtisch → „Widgets bearbeiten …“ → nach „Mehrmonatskalender“ suchen und Größe Mittel, Groß oder Extragroß wählen."
+          }
+        }
+      }
+    },
+    "Free software under the GNU General Public License v3 or later, without any warranty.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freie Software unter der GNU General Public License v3 oder neuer, ohne Gewährleistung."
+          }
+        }
+      }
+    },
+    "License": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lizenz"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

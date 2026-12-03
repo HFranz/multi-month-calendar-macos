@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		AF3000000000000000000015 /* MultiMonthCalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000001 /* MultiMonthCalendarApp.swift */; };
+		AF3000000000000000000016 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000002 /* ContentView.swift */; };
+		AF3000000000000000000017 /* CalendarModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000004 /* CalendarModel.swift */; };
+		AF3000000000000000000018 /* MonthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000005 /* MonthViews.swift */; };
+		AF3000000000000000000019 /* CalendarModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000004 /* CalendarModel.swift */; };
+		AF300000000000000000001A /* MonthViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000005 /* MonthViews.swift */; };
+		AF300000000000000000001B /* MultiMonthWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000006 /* MultiMonthWidgetBundle.swift */; };
+		AF300000000000000000001C /* MultiMonthWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF1000000000000000000007 /* MultiMonthWidget.swift */; };
+		AF300000000000000000001E /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AF100000000000000000000B /* InfoPlist.xcstrings */; };
+		AF300000000000000000001F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF100000000000000000000C /* Assets.xcassets */; };
+		AF3000000000000000000020 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AF100000000000000000000D /* Localizable.xcstrings */; };
+		AF3000000000000000000021 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = AF100000000000000000000D /* Localizable.xcstrings */; };
+		AF3000000000000000000022 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF100000000000000000000C /* Assets.xcassets */; };
+		AF300000000000000000001D /* MultiMonthWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AF100000000000000000000F /* MultiMonthWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF700000000000000000002D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF600000000000000000002C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AF500000000000000000002B;
+			remoteInfo = MultiMonthWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		AF4000000000000000000026 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AF300000000000000000001D /* MultiMonthWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		AF1000000000000000000001 /* MultiMonthCalendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiMonthCalendarApp.swift; sourceTree = "<group>"; };
+		AF1000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AF1000000000000000000003 /* MultiMonthCalendar.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MultiMonthCalendar.entitlements; sourceTree = "<group>"; };
+		AF1000000000000000000004 /* CalendarModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarModel.swift; sourceTree = "<group>"; };
+		AF1000000000000000000005 /* MonthViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthViews.swift; sourceTree = "<group>"; };
+		AF1000000000000000000006 /* MultiMonthWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiMonthWidgetBundle.swift; sourceTree = "<group>"; };
+		AF1000000000000000000007 /* MultiMonthWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiMonthWidget.swift; sourceTree = "<group>"; };
+		AF1000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF1000000000000000000009 /* MultiMonthWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MultiMonthWidgetExtension.entitlements; sourceTree = "<group>"; };
+		AF100000000000000000000A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AF100000000000000000000B /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		AF100000000000000000000C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AF100000000000000000000D /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		AF100000000000000000000E /* MultiMonthCalendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MultiMonthCalendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF100000000000000000000F /* MultiMonthWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MultiMonthWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AF4000000000000000000024 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF4000000000000000000028 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AF2000000000000000000010 = {
+			isa = PBXGroup;
+			children = (
+				AF2000000000000000000011 /* MultiMonthCalendar */,
+				AF2000000000000000000012 /* Shared */,
+				AF2000000000000000000013 /* MultiMonthWidget */,
+				AF2000000000000000000014 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF2000000000000000000011 /* MultiMonthCalendar */ = {
+			isa = PBXGroup;
+			children = (
+				AF1000000000000000000001 /* MultiMonthCalendarApp.swift */,
+				AF1000000000000000000002 /* ContentView.swift */,
+				AF100000000000000000000C /* Assets.xcassets */,
+				AF100000000000000000000B /* InfoPlist.xcstrings */,
+				AF100000000000000000000A /* Info.plist */,
+				AF1000000000000000000003 /* MultiMonthCalendar.entitlements */,
+			);
+			path = MultiMonthCalendar;
+			sourceTree = "<group>";
+		};
+		AF2000000000000000000012 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				AF1000000000000000000004 /* CalendarModel.swift */,
+				AF1000000000000000000005 /* MonthViews.swift */,
+				AF100000000000000000000D /* Localizable.xcstrings */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AF2000000000000000000013 /* MultiMonthWidget */ = {
+			isa = PBXGroup;
+			children = (
+				AF1000000000000000000006 /* MultiMonthWidgetBundle.swift */,
+				AF1000000000000000000007 /* MultiMonthWidget.swift */,
+				AF1000000000000000000008 /* Info.plist */,
+				AF1000000000000000000009 /* MultiMonthWidgetExtension.entitlements */,
+			);
+			path = MultiMonthWidget;
+			sourceTree = "<group>";
+		};
+		AF2000000000000000000014 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AF100000000000000000000E /* MultiMonthCalendar.app */,
+				AF100000000000000000000F /* MultiMonthWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AF500000000000000000002A /* MultiMonthCalendar */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF8000000000000000000030 /* Build configuration list for PBXNativeTarget "MultiMonthCalendar" */;
+			buildPhases = (
+				AF4000000000000000000023 /* Sources */,
+				AF4000000000000000000024 /* Frameworks */,
+				AF4000000000000000000025 /* Resources */,
+				AF4000000000000000000026 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AF700000000000000000002E /* PBXTargetDependency */,
+			);
+			name = MultiMonthCalendar;
+			productName = MultiMonthCalendar;
+			productReference = AF100000000000000000000E /* MultiMonthCalendar.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AF500000000000000000002B /* MultiMonthWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AF8000000000000000000031 /* Build configuration list for PBXNativeTarget "MultiMonthWidgetExtension" */;
+			buildPhases = (
+				AF4000000000000000000027 /* Sources */,
+				AF4000000000000000000028 /* Frameworks */,
+				AF4000000000000000000029 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MultiMonthWidgetExtension;
+			productName = MultiMonthWidgetExtension;
+			productReference = AF100000000000000000000F /* MultiMonthWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF600000000000000000002C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					AF500000000000000000002A = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					AF500000000000000000002B = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AF800000000000000000002F /* Build configuration list for PBXProject "MultiMonthCalendar" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				de,
+				en,
+				Base,
+			);
+			mainGroup = AF2000000000000000000010;
+			productRefGroup = AF2000000000000000000014 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AF500000000000000000002A /* MultiMonthCalendar */,
+				AF500000000000000000002B /* MultiMonthWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AF4000000000000000000025 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF300000000000000000001F /* Assets.xcassets in Resources */,
+				AF300000000000000000001E /* InfoPlist.xcstrings in Resources */,
+				AF3000000000000000000020 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF4000000000000000000029 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF3000000000000000000022 /* Assets.xcassets in Resources */,
+				AF3000000000000000000021 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AF4000000000000000000023 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF3000000000000000000015 /* MultiMonthCalendarApp.swift in Sources */,
+				AF3000000000000000000016 /* ContentView.swift in Sources */,
+				AF3000000000000000000017 /* CalendarModel.swift in Sources */,
+				AF3000000000000000000018 /* MonthViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF4000000000000000000027 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF300000000000000000001B /* MultiMonthWidgetBundle.swift in Sources */,
+				AF300000000000000000001C /* MultiMonthWidget.swift in Sources */,
+				AF3000000000000000000019 /* CalendarModel.swift in Sources */,
+				AF300000000000000000001A /* MonthViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AF700000000000000000002E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AF500000000000000000002B /* MultiMonthWidgetExtension */;
+			targetProxy = AF700000000000000000002D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AF9000000000000000000032 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AF9000000000000000000033 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AF9000000000000000000034 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MultiMonthCalendar/MultiMonthCalendar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MultiMonthCalendar/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Multi-Month Calendar";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Heinrich Franz. Free software under the GNU GPL v3 or later. No warranty.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.hfranz.MultiMonthCalendar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AF9000000000000000000035 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MultiMonthCalendar/MultiMonthCalendar.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MultiMonthCalendar/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Multi-Month Calendar";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2026 Heinrich Franz. Free software under the GNU GPL v3 or later. No warranty.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.hfranz.MultiMonthCalendar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AF9000000000000000000036 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MultiMonthWidget/MultiMonthWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MultiMonthWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Multi-Month Calendar";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.hfranz.MultiMonthCalendar.Widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AF9000000000000000000037 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = MultiMonthWidget/MultiMonthWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MultiMonthWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Multi-Month Calendar";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.hfranz.MultiMonthCalendar.Widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AF800000000000000000002F /* Build configuration list for PBXProject "MultiMonthCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF9000000000000000000032 /* Debug */,
+				AF9000000000000000000033 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF8000000000000000000030 /* Build configuration list for PBXNativeTarget "MultiMonthCalendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF9000000000000000000034 /* Debug */,
+				AF9000000000000000000035 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AF8000000000000000000031 /* Build configuration list for PBXNativeTarget "MultiMonthWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF9000000000000000000036 /* Debug */,
+				AF9000000000000000000037 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF600000000000000000002C /* Project object */;
+}
