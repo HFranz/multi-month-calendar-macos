@@ -1,7 +1,14 @@
-# Multi-Month Calendar – macOS Widget
+<p align="center">
+  <img src="docs/social-preview.png" alt="Multi-Month Calendar: macOS widget showing the previous, current and next month" width="100%">
+</p>
 
-[![Build](https://github.com/HFranz/multi-month-calendar-macos/actions/workflows/build.yml/badge.svg)](https://github.com/HFranz/multi-month-calendar-macos/actions/workflows/build.yml)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+<h1 align="center">Multi-Month Calendar for macOS</h1>
+
+<p align="center">
+  <a href="https://github.com/HFranz/multi-month-calendar-macos/actions/workflows/build.yml"><img src="https://github.com/HFranz/multi-month-calendar-macos/actions/workflows/build.yml/badge.svg" alt="Build"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-lightgrey.svg" alt="macOS 14+">
+</p>
 
 A desktop and Notification Center widget for macOS that shows the **previous, current and next month** at a glance, with month navigation. The companion app shows six months.
 
