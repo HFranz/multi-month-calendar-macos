@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Large widget: larger day font and navigation buttons to make better use
+  of the available space.
+- Medium widget: slightly smaller "today" circle so it no longer touches
+  the neighboring dates.
+
+### Fixed
+
+- Medium widget: two-digit dates no longer run together. Smaller day font,
+  added column spacing and tighter spacing between months.
+
 ## [1.0.0] - 2026-12-03
 
 ### Added
